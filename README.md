@@ -1,3 +1,8 @@
+<img width="1329" height="1164" alt="db36a6c9-2e7a-435f-aa61-fad7190f1660" src="https://github.com/user-attachments/assets/a76cda00-e737-4720-9d1a-d54f58a5bfbe" />
+<img width="1325" height="1157" alt="81473450-a32e-462b-bb67-82d86309d5a4" src="https://github.com/user-attachments/assets/15e94e41-7f4d-48d4-b54b-559193d1f57c" />
+
+
+
 # Gather Watch Party
 
 A shared virtual browser for watching together. Each room uses a room code and shareable URL, with live participant presence and an ad-filtered Hyperbeam browser.
