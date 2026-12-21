@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test:room-state": "node --test tests/room-state.test.js"
+    "test:room-state": "node --test netlify/functions/room-state.test.js"
   },
   "dependencies": {
     "@hyperbeam/web": "^0.0.39",
