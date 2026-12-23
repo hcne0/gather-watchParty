@@ -159,6 +159,7 @@ export const handler = async (event) => {
           region,
           ublock,
           start_url: 'https://www.youtube.com',
+          fps: 30,
           quality: { mode: 'smooth' },
           timeout: { offline: 120, inactive: 7200, absolute: 18000, warning: 120 },
         }),

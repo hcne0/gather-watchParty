@@ -5,3 +5,9 @@ dist/
 .env.*
 !.env.example
 npm-debug.log*
+
+.agents/
+skills-lock.json
+
+.agents/
+skills-lock.json
