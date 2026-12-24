@@ -1,43 +1,35 @@
 :root {
-  /* Primitive palette */
-  --primitive-ink-950: #09090b;
-  --primitive-ink-900: #111114;
-  --primitive-ink-850: #17171c;
-  --primitive-ink-800: #202027;
-  --primitive-violet-300: #c4b5fd;
-  --primitive-violet-400: #a78bfa;
-  --primitive-violet-600: #7162cf;
-  --primitive-rose-300: #f9a8d4;
-  --primitive-green-400: #4ade80;
-  --primitive-red-300: #fca5a5;
+  /* WASM Arcade-inspired Neo-Brutalist Retro Arcade Palette */
+  --paper: #f3f1eb;
+  --paper-alt: #ebe7de;
+  --card: #ffffff;
+  --sunken: #e7e3d8;
+  --ink: #0f0f14;
+  --ink-soft: #22232c;
+  --muted: #525360;
+  --grid-line: rgba(15, 15, 20, 0.065);
 
-  /* Semantic palette */
-  --g-canvas: var(--primitive-ink-950);
-  --g-sidebar: var(--primitive-ink-900);
-  --g-surface: var(--primitive-ink-850);
-  --g-surface-raised: var(--primitive-ink-800);
-  --g-text: #f4f4f5;
-  --g-text-secondary: #c4c4cc;
-  --g-text-muted: #a1a1aa;
-  --g-border: rgba(255, 255, 255, .1);
-  --g-border-strong: rgba(255, 255, 255, .16);
-  --g-accent: var(--primitive-violet-400);
-  --g-accent-strong: var(--primitive-violet-600);
-  --g-accent-soft: rgba(167, 139, 250, .12);
-  --g-positive: var(--primitive-green-400);
-  --g-danger: var(--primitive-red-300);
-  --g-focus: var(--primitive-violet-300);
+  /* Signature System / Category Accents */
+  --sys-hub: #a288f4;
+  --sys-strategy: #f2554c;
+  --sys-watch: #3cb4f4;
+  --sys-casual: #31d17b;
+  --sys-pink: #f472b6;
+  --hi: #facc15;
+  --hi-hover: #fde047;
 
-  /* Component and layout tokens */
-  --g-radius-sm: 8px;
-  --g-radius-md: 12px;
-  --g-radius-lg: 16px;
-  --g-control-height: 44px;
-  --g-space-1: 4px;
-  --g-space-2: 8px;
-  --g-space-3: 12px;
-  --g-space-4: 16px;
-  --g-space-6: 24px;
-  --g-motion-fast: 160ms;
-  --g-motion-standard: 220ms;
+  /* Crisp Borders & Hard Offset Shadows */
+  --bw: 3px;
+  --bw-sm: 2px;
+  --shadow: 4px 4px 0 var(--ink);
+  --shadow-lg: 6px 6px 0 var(--ink);
+  --shadow-sm: 2px 2px 0 var(--ink);
+
+  /* Typography */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  /* Layout */
+  --header-h: 64px;
+  --max-w: 1380px;
 }

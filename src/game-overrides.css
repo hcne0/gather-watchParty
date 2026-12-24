@@ -1,7 +1,51 @@
-.uno-hand-card { transform: translateY(var(--fan-lift)) rotate(var(--fan-rotation)); }
-.uno-hand-card.uno-playable { transform: translateY(calc(var(--fan-lift) - 5px)) rotate(var(--fan-rotation)); }
-.uno-hand-card.uno-playable:hover { transform: translateY(-12px) rotate(0deg); }
-.uno-spectator-note { margin: 22px 0; padding: 17px; color: #b7b3c3; border: 1px solid rgba(255,255,255,.08); border-radius: 9px; background: rgba(255,255,255,.025); text-align: center; font-size: 9px; line-height: 1.55; }
-.uno-mini-stack { position: relative; display: inline-block; width: 19px; height: 15px; margin-right: 4px; vertical-align: -4px; }.uno-mini-stack i { position: absolute; top: 1px; left: 4px; width: 10px; height: 14px; border: 1px solid rgba(255,255,255,.65); border-radius: 2px; background: repeating-linear-gradient(135deg, #7161c5 0 2px, #413a7e 2px 4px); }.uno-mini-stack i:nth-child(1) { left: 0; transform: rotate(-13deg); }.uno-mini-stack i:nth-child(3) { left: 8px; transform: rotate(13deg); }
-.ludo-dice-face.dice-rolling { animation: ludo-roll .62s cubic-bezier(.2,.7,.3,1) infinite; }
-@keyframes ludo-roll { 0% { transform: rotate(0deg) scale(1); } 25% { transform: rotate(-12deg) scale(1.06); } 50% { transform: rotate(8deg) scale(.96); } 75% { transform: rotate(-5deg) scale(1.04); } 100% { transform: rotate(0deg) scale(1); } }
+.uno-spectator-note {
+  margin: 10px 0;
+  padding: 16px;
+  border: var(--bw-sm) solid var(--ink);
+  background: var(--paper);
+  color: var(--ink-soft);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.uno-mini-stack {
+  position: relative;
+  display: inline-block;
+  width: 19px;
+  height: 15px;
+  margin-right: 5px;
+  vertical-align: -3px;
+}
+
+.uno-mini-stack i {
+  position: absolute;
+  top: 1px;
+  left: 4px;
+  width: 10px;
+  height: 14px;
+  border: 1.5px solid var(--ink);
+  background: var(--sys-hub);
+}
+
+.uno-mini-stack i:nth-child(1) {
+  left: 0;
+  transform: rotate(-12deg);
+}
+
+.uno-mini-stack i:nth-child(3) {
+  left: 8px;
+  transform: rotate(12deg);
+}
+
+.ludo-dice-face.dice-rolling {
+  animation: ludo-roll 0.56s ease-in-out infinite;
+}
+
+@keyframes ludo-roll {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-10deg) scale(1.06); }
+  50% { transform: rotate(8deg) scale(0.96); }
+  75% { transform: rotate(-4deg) scale(1.03); }
+  100% { transform: rotate(0deg) scale(1); }
+}
